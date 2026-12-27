@@ -517,157 +517,6 @@ html.gs .rv,html.gs .stg>*{transition:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
-<style data-polish>
-/* --- type: accent phrases stay whole, centred text is balanced --- */
-.hero h1 .acc,.h2 .acc,.h3 .acc{display:inline-block}
-.sub,.lead{text-wrap:balance}
-.logo small,.rev .who small,.vsc h4 span,.hs .q,.br .fm i,.br .kind,.bl .rd,.rest small,.formula span small,.sgrid .lbl{font-size:12px}
-.formula span small{opacity:.9}
-.formula .v small{color:#fff}
-@media (max-width:420px){.hs .lb{font-size:12px}}
-
-/* --- controls: comfortable to press --- */
-.btn.sm,.chips button,.tabs button{min-height:44px}
-.ctrl .nav,.arrows button{width:44px;height:44px;flex:none}
-.say{position:relative}
-.say::after{content:"";position:absolute;inset:-5px;border-radius:50%}
-:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
-@media (min-width:1000px){.arrows{display:none}}
-
-/* --- progress rail: the owl stays inside the window --- */
-.rail .rowl{margin-left:-32px}
-.rail .rpct{right:52px}
-@media (max-width:759px){.rail .rowl{margin-left:-24px}.rail .rpct{right:40px}}
-
-/* --- sentence grid: nothing sits on top of the labels --- */
-.sgrid .col .vt{top:25%}
-.sgrid .col .fl{transition:translate .5s cubic-bezier(.22,1,.36,1)}
-.sgrid.labels .col .fl{translate:-50% 48px}
-
-/* --- street: the rest of the sentence waits on the left --- */
-.rest{right:auto;left:12px}
-.hs .lb.away{z-index:6}
-
-/* --- frame: the tag stays inside the card --- */
-.brk{padding-right:84px}
-.brk .clamp{right:40px}
-.brk .clamp span{font-size:12px}
-
-/* --- chat phone: readable messages --- */
-.qa .phone{width:min(330px,88vw);aspect-ratio:9/18}
-.msg .t,.qr button,.ask,.chat-top .nm{font-size:12px}
-.qr button{min-height:40px}
-
-/* --- answers react --- */
-.zone .tile.r2{animation:lockin .5s cubic-bezier(.22,1,.36,1)}
-@keyframes lockin{0%{box-shadow:0 0 0 0 rgba(118,80,184,.5)}100%{box-shadow:0 0 0 14px rgba(118,80,184,0)}}
-@media (max-width:480px){.ctrl{gap:6px}.dots{gap:4px}.dots i.on{width:14px}}
-/* == phone first == */
-:root{--out:cubic-bezier(.22,1,.36,1);--pw:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),url(../media/tx-paper.webp) 0 0/300px;--pt:url(../media/tx-paper.webp) 0 0/300px;--scr:radial-gradient(circle,#8B8895 0 2.4px,rgba(0,0,0,.22) 2.5px 3.4px,transparent 3.6px)}
-body{background:var(--pw),#fff}
-.mintbg{background:linear-gradient(rgba(211,247,225,.45),rgba(211,247,225,.45)),var(--pt),var(--mint)}
-section{padding-block:66px}
-.tag{font-size:16px}.sub,.lead{font-size:17.5px}
-.btn{border-radius:14px;min-height:56px;font-size:17px;box-shadow:0 5px 0 #4E3388,0 20px 20px -14px rgba(50,25,110,.8);background:linear-gradient(rgba(118,82,187,.55),rgba(118,82,187,.55)),var(--pt),var(--purple);transition:translate .16s var(--out),box-shadow .16s}
-.btn:hover{scale:1;translate:0 -2px;background:linear-gradient(rgba(118,82,187,.55),rgba(118,82,187,.55)),var(--pt),var(--purple)}.btn:active{translate:0 4px;box-shadow:0 1px 0 #4E3388}
-.btn.ghost{background:var(--pw),#fff;box-shadow:0 5px 0 #CBC2E4,0 18px 18px -14px rgba(50,25,110,.5)}.btn.ghost:active{box-shadow:0 1px 0 #CBC2E4}
-.btn.yel{background:var(--yellow);box-shadow:0 5px 0 #B87A10,0 18px 18px -14px rgba(120,70,0,.7)}
-.btn.sm{min-height:48px;font-size:15.5px;box-shadow:0 3px 0 #4E3388}
-.chips button,.tabs button,.qr button{min-height:48px;font-size:16px}.chips button:active,.tabs button:active,.say:active,.ctrl button:active{scale:.95}
-.say{width:46px!important;height:46px!important}.say::after{inset:-1px}
-.card,.rev,.feat{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 18px 20px -16px rgba(50,30,110,.45)}
-.card{background:var(--pw),#fff}
-
-/* paper town: photographed facades under cut-out roofs */
-.th{position:relative;aspect-ratio:120/146}
-.th svg{position:absolute;left:0;top:0;width:100%;height:46%;z-index:2;overflow:visible;filter:drop-shadow(0 5px 3px rgba(35,20,70,.4))}
-.th i{position:absolute;left:5%;right:5%;top:37%;bottom:0;border:3px solid #fff;border-bottom:0;background:url(../media/walls.webp) 0 50%/auto 118%;box-shadow:inset 0 14px 10px -6px rgba(20,10,40,.6),0 10px 10px -5px rgba(20,40,30,.5)}
-.th i{background-size:306% auto;background-position:0 65%}.w2 i{background-position:50% 88%}.w3 i{background-position:100% 60%}
-.th b{position:absolute;left:50%;top:17%;translate:-50% 0;z-index:3;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--purple);font:800 18px/1 var(--f);box-shadow:0 0 0 3px var(--purple),0 5px 6px rgba(20,10,50,.4)}
-.w2 b{background:var(--yellow);color:var(--ink);box-shadow:0 0 0 3px #fff,0 5px 6px rgba(20,10,50,.4)}
-.hero{padding:74px 0 0;background:linear-gradient(rgba(94,212,220,.4),rgba(94,212,220,.4)),var(--pt),#5ED4DC}
-.hero .stage,.hero .phone,.hero>.cloud{display:none}
-.hero .wrap{display:flex;flex-direction:column;gap:0;padding:0}
-.hero .txt{display:contents}
-.hero .txt>div:first-child{order:1;margin:0 0 12px!important;padding:0 var(--gut)}
-.h1{font-size:clamp(38px,11vw,78px)}
-.hero .h1{order:2;padding:0 40px 0 var(--gut)}.hero .h1 .acc{color:#4F2F9A}
-.town{order:3;position:relative;height:336px;margin-top:10px;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.hero .cta{order:4;margin:0;padding:18px var(--gut) 0;display:grid;gap:12px;background:linear-gradient(rgba(108,203,111,.45),rgba(108,203,111,.45)),var(--pt),#6CCB6F}
-.hero p.hp{order:5;margin:0;max-width:none;padding:22px var(--gut) 0;font-size:18px;background:linear-gradient(rgba(108,203,111,.45),rgba(108,203,111,.45)),var(--pt),#6CCB6F;color:#0E2B14}
-.hero .say-line{order:6;margin:0;border-radius:0;padding:18px var(--gut) 30px;background:linear-gradient(rgba(108,203,111,.45),rgba(108,203,111,.45)),var(--pt),#6CCB6F;font-size:19px;justify-content:space-between}
-.hero .say-line b{color:#47288F}
-.town .cl{position:absolute;fill:#fff;width:104px;filter:drop-shadow(0 6px 3px rgba(10,80,90,.25))}
-.town .cl.x{left:-18px;top:8px}.town .cl.y{right:16px;top:-2px;width:84px}
-.town .land{position:absolute;left:0;bottom:0;width:100%;height:100%}
-.town .land path{filter:drop-shadow(0 -4px 3px rgba(10,60,40,.28))}
-.town .th{position:absolute;width:31%;bottom:104px}
-.town .w1{left:2.5%}.town .w2{left:34.5%;bottom:118px}.town .w3{right:2.5%}
-.town .ow{position:absolute;width:70px;height:82px;left:5%;bottom:14px;z-index:5;filter:drop-shadow(0 7px 4px rgba(10,50,30,.4))}
-.ts{position:absolute;z-index:4;left:18%;top:196px;translate:-50% 0;white-space:nowrap;padding:12px 17px 13px;border-radius:7px;background:var(--scr) 5px 50%/8px 8px no-repeat,var(--scr) calc(100% - 5px) 50%/8px 8px no-repeat,var(--pw),#fff;font:800 clamp(17px,5vw,21px)/1 var(--f);letter-spacing:-.02em;color:var(--ink);box-shadow:0 3px 0 #C7C0DA,0 12px 10px -5px rgba(20,10,50,.55)}
-.ts.v{left:50%;top:184px;background:var(--scr) 5px 50%/8px 8px no-repeat,var(--scr) calc(100% - 5px) 50%/8px 8px no-repeat,var(--purple);color:#fff;box-shadow:0 3px 0 #4E3388,0 12px 10px -5px rgba(20,10,50,.6)}
-.ts.s{left:82%}.ts.r{left:70%;top:274px;background:var(--butter);box-shadow:0 3px 0 #D3AE63,0 10px 9px -5px rgba(20,10,50,.5)}
-.ts.a{z-index:5;background:var(--scr) 5px 50%/8px 8px no-repeat,var(--scr) calc(100% - 5px) 50%/8px 8px no-repeat,var(--yellow);box-shadow:0 3px 0 #B87A10,0 12px 10px -5px rgba(20,10,50,.55)}
-.nailx{position:absolute;z-index:6;left:50%;top:184px;translate:-50% -9px;width:15px;height:15px;border-radius:50%;background:#EDEBF5;box-shadow:inset -2px -3px 0 rgba(0,0,0,.28),0 3px 3px rgba(0,0,0,.45)}
-
-/* story: till receipts with a snapshot */
-.rev{border-radius:4px 4px 0 0;padding:0 18px 30px;font-size:17px;background-image:linear-gradient(rgba(255,255,255,.18),rgba(255,255,255,.18)),url(../media/tx-paper.webp)!important;background-size:300px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50% 100%/14px 100% repeat-x;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50% 100%/14px 100% repeat-x}
-.rev .shot{display:block;margin:12px -6px 2px;height:142px;border:6px solid #fff;box-shadow:0 6px 8px -3px rgba(40,20,60,.4);overflow:hidden;rotate:-1.4deg}.rev:nth-child(2) .shot{rotate:1.2deg}
-.rev .shot img{width:100%;height:112%;object-fit:cover}
-.rev .who{font-size:15px}.rev .who small,.rev .who .n{font-size:14px}.rev .who .av{width:42px;height:42px}
-.arrows button{width:48px;height:48px}
-
-/* house number plates */
-.stats{gap:14px}.stat,.stat+.stat{border:0;padding:8px 6px}
-.stat .num{font-weight:800;color:#fff;align-items:center;gap:8px;padding:8px 26px 12px 24px;border-radius:12px;background:var(--scr) 9px 50%/9px 9px no-repeat,var(--scr) calc(100% - 9px) 50%/9px 9px no-repeat,linear-gradient(rgba(118,82,187,.5),rgba(118,82,187,.5)),var(--pt),var(--purple);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px rgba(60,30,120,.5),0 5px 0 #4E3388,0 22px 18px -14px rgba(50,25,110,.7);rotate:-1.6deg}
-.stat:nth-child(2) .num{rotate:1.2deg;color:var(--ink);background:var(--scr) 9px 50%/9px 9px no-repeat,var(--scr) calc(100% - 9px) 50%/9px 9px no-repeat,linear-gradient(rgba(249,173,44,.5),rgba(249,173,44,.5)),var(--pt),var(--yellow);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px rgba(150,90,0,.4),0 5px 0 #B87A10,0 22px 18px -14px rgba(120,70,0,.6)}
-.stat .num small{color:inherit;font-size:21px}.stat p{font-size:17px;margin-top:18px;color:var(--ink-2)}
-
-/* route cards */
-.feat{border-radius:16px}.feat b{font-size:19px}.feat p{font-size:16px}
-.feat .ill{height:166px}.feat .ill.g1{background:var(--pt),#7D86F2}.feat .ill.g2{background:var(--pt),#46CFD6}.feat .ill.g3{background:var(--pt),#6DB4F5}.feat .ill.g4{background:var(--pt),#B798F0}.feat .ill.g5{background:var(--pt),#F6B043}.feat .ill.g6{background:var(--pt),#6CCB6F}
-.feat .ill .hill{background:rgba(255,255,255,.42);box-shadow:0 -6px 8px -2px rgba(20,20,60,.22);height:86px}
-.feat .ill svg.o{filter:drop-shadow(0 6px 4px rgba(20,10,60,.35))}
-.feat .ill .bad{width:46px;height:46px}
-
-/* diagrams */
-.sgrid .col{background:linear-gradient(rgba(200,240,190,.4),rgba(200,240,190,.4)),var(--pt),#C8F0BE}.sgrid .col.vb{background:linear-gradient(rgba(118,82,187,.5),rgba(118,82,187,.5)),var(--pt),var(--purple)}
-.sgrid .tk{font-size:15px;box-shadow:0 3px 0 rgba(60,40,110,.25),0 12px 10px -6px rgba(40,30,90,.5)}.sgrid .col .cn,.sgrid .lbl{font-size:13.5px;color:#2F4A32}.sgrid .col.vb .cn,.sgrid .col.vb .lbl{color:#fff}
-.vsc li{font-size:16.5px;min-height:48px}.vsc h4{font-size:20px}
-.quote{font-size:17.5px;border-radius:16px;background:linear-gradient(rgba(17,17,20,.55),rgba(17,17,20,.55)),var(--pt),#17161C;box-shadow:0 20px 20px -16px rgba(20,10,50,.7)}.quote small{font-size:14.5px;color:#C4C1CF}
-.street{border-radius:20px;padding:26px 8px 0;background:linear-gradient(rgba(94,212,220,.4),rgba(94,212,220,.4)),var(--pt),#5ED4DC;box-shadow:0 22px 22px -18px rgba(20,60,60,.6)}
-.hs .rn{display:none}.hs .lb{top:auto;bottom:46px;translate:-50% 0;border-radius:7px;font-size:15px;font-weight:700;padding:11px 9px 12px;box-shadow:0 3px 0 #C7C0DA,0 10px 9px -4px rgba(20,10,50,.55)}
-.hs.h2v .lb{box-shadow:0 3px 0 #4E3388,0 10px 9px -4px rgba(20,10,50,.55)}.hs .q{font-size:14px;margin-top:10px}
-.street .rest{font-size:16px}
-.br{border-radius:12px;padding:15px 14px}.br b{font-size:17px}.br small{font-size:15.5px}.br .fm i{font-size:14px;padding:7px 9px}.br .kind{font-size:13px}
-.ex .exn{font-size:14px}.ex .exr,.exx{font-size:16.5px}
-.msg .t,.qr button,.ask,.chat-top .nm{font-size:14px}
-@media (max-width:759px){.exbtns{display:grid}.exbtns .btn{width:100%}}
-@media (max-width:374px){.town{height:312px}.ts{top:182px;padding-inline:14px}.ts.v,.nailx{top:170px}.ts.r{top:254px}}
-
-@media (min-width:760px){
-  section{padding-block:96px}
-  .hero{padding:110px 0 0}
-  .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);max-width:1180px;margin:auto;align-items:end;column-gap:30px;padding:0 var(--gut)}
-  .hero .txt{display:block;align-self:center;padding-bottom:70px}.hero .txt>*{background:none!important;padding:0!important}
-  .hero p.hp{margin-top:18px;max-width:36ch}.hero .say-line{margin-top:18px;gap:18px}.hero .cta{margin-top:24px;display:flex}
-  .town{height:clamp(420px,46vw,620px);margin:0 calc((100vw - min(100vw,1180px))/-2 - var(--gut)) 0 0;overflow:visible}
-  .town .th{bottom:27%}.town .w2{bottom:31%}
-  .ts{top:auto;bottom:30%;font-size:26px;padding:16px 24px 17px}.ts.v{top:auto;bottom:34%}.ts.r{top:auto;bottom:9%}.nailx{top:auto;bottom:calc(34% + 48px);translate:-50% 0}
-  .town .ow{width:120px;height:140px;bottom:3%}.town .th b{width:50px;height:50px;font-size:26px}
-  .rev{font-size:16.5px}.feats{flex-wrap:nowrap}
-  .stats{gap:20px}.stat+.stat{border:0}.stat .num{font-size:92px}
-  .hs .lb{font-size:19px;padding:14px 18px 15px;bottom:50px}
-}
-@media (min-width:1000px){.feats{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}}
-
-.btn.ghost.sm{box-shadow:0 3px 0 #CBC2E4}
-@media (min-width:760px){.town .land{left:-100vw;width:calc(100% + 100vw)}.hero{overflow:hidden}}
-@media (min-width:760px){.hero .txt{padding-bottom:104px}}
-/* == end phone first == */
-/* --- промежуточные ширины --- */
-@media (min-width:900px) and (max-width:1099px){.rev{flex:0 1 320px;min-width:0}}
-</style>
 </head>
 <body>
 
@@ -827,14 +676,6 @@ section{padding-block:66px}
         <a class="btn ghost" href="#ex"><svg class="ic"><use href="#i-puzzle"/></svg> Сразу к упражнению</a>
       </div>
     </div>
-    <div class="town" role="img" aria-label="Сова идёт по дорожке к трём домам с номерами 1, 2 и 3">
-      <svg class="cl x" viewBox="0 0 120 50"><use href="#cloudS"/></svg><svg class="cl y" viewBox="0 0 120 50"><use href="#cloudS"/></svg>
-      <svg class="land" viewBox="0 0 390 336" preserveAspectRatio="none"><path d="M0 214Q80 168 180 200T390 178V336H0Z" fill="#9BE08F"/></svg>
-      <div class="th w1" aria-hidden="true"><svg viewBox="0 0 120 66"><path d="M0 60L20 16Q60 -8 100 16L120 60Q60 48 0 60Z" fill="#8C6CE0"/><path d="M8 54Q60 46 112 54" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M13 41Q60 33 107 41" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M18 28Q60 20 102 28" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M23 15Q60 7 97 15" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M0 60Q60 48 120 60V66Q60 54 0 66Z" fill="#6A47B0"/></svg><i></i><b>1</b></div><div class="th w2" aria-hidden="true"><svg viewBox="0 0 120 66"><path d="M0 60L20 16Q60 -8 100 16L120 60Q60 48 0 60Z" fill="#7652BB"/><path d="M8 54Q60 46 112 54" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M13 41Q60 33 107 41" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M18 28Q60 20 102 28" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M23 15Q60 7 97 15" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M0 60Q60 48 120 60V66Q60 54 0 66Z" fill="#553A8E"/></svg><i></i><b>2</b></div><div class="th w3" aria-hidden="true"><svg viewBox="0 0 120 66"><path d="M0 60L20 16Q60 -8 100 16L120 60Q60 48 0 60Z" fill="#8C6CE0"/><path d="M8 54Q60 46 112 54" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M13 41Q60 33 107 41" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M18 28Q60 20 102 28" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M23 15Q60 7 97 15" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M0 60Q60 48 120 60V66Q60 54 0 66Z" fill="#6A47B0"/></svg><i></i><b>3</b></div>
-      <svg class="land" viewBox="0 0 390 336" preserveAspectRatio="none"><path d="M0 238Q110 214 210 232T390 226V336H0Z" fill="#6CCB6F"/><path d="M-10 288Q120 250 240 276T410 262" fill="none" stroke="#E9A85A" stroke-width="54"/><path d="M-10 288Q120 250 240 276T410 262" fill="none" stroke="#F8D49C" stroke-width="42"/><path d="M0 322Q90 304 190 322T390 312V336H0Z" fill="#6CCB6F"/></svg>
-      <svg class="ow" viewBox="0 0 120 140"><use href="#owl"/></svg>
-      <span class="ts a">Morgen</span><span class="ts v">gehe</span><span class="ts s">ich</span><span class="ts r">ins Kino.</span><i class="nailx"></i>
-    </div>
     <div class="stage">
       <svg class="scene" viewBox="0 0 400 330" role="img" aria-label="Сова идёт по дорожке к трём домам с номерами 1, 2 и 3">
         <path d="M0 196 Q70 150 160 180 Q250 208 320 168 Q370 148 400 158 V330 H0Z" fill="#8EDB86"/>
@@ -911,19 +752,16 @@ section{padding-block:66px}
     <p class="sub">Три части. Короткие. Как очередь в восемь утра.</p>
     <div class="revs hsc" id="revs">
       <article class="rev">
-        <span class="shot" aria-hidden="true"><img src="../media/shop.webp" alt="" width="420" height="173" loading="lazy" decoding="async"></span>
         <p>Первый месяц в Австрии. Захожу в Spar. Акция на кофе. Хочу сказать кассирше, что завтра приду ещё. Собираю фразу в голове. Из русских деталей.</p>
         <p>Говорю, <em>Morgen ich komme wieder.</em></p>
         <div class="who"><span class="av">Ш</span><span>Шынгыс<small>Wien · студент</small></span><span class="n"><svg class="ic"><use href="#i-star"/></svg> 1/3</span></div>
       </article>
       <article class="rev">
-        <span class="shot" aria-hidden="true"><img src="../media/coins.webp" alt="" width="420" height="182" loading="lazy" decoding="async"></span>
         <p>Кассирша смотрит на меня. Долго. Как инспектор налоговой.</p>
         <p>Говорит, <em>Morgen komme ich wieder?</em> Говорю, ja. Говорит, gut. И отдаёт чек. Без улыбки.</p>
         <div class="who"><span class="av">Ш</span><span>Шынгыс<small>Wien · студент</small></span><span class="n"><svg class="ic"><use href="#i-star"/></svg> 2/3</span></div>
       </article>
       <article class="rev">
-        <span class="shot" aria-hidden="true"><img src="../media/wien.webp" alt="" width="420" height="224" loading="lazy" decoding="async"></span>
         <p>Я вышел и полчаса стоял у входа. Что она сделала? Поменяла два слова местами. <em>ich</em> и <em>komme</em>.</p>
         <p>Глагол встал на второе место. Я отошёл на третье. Так я узнал про инверсию. Бесплатно. Вместе с кофе.</p>
         <div class="who"><span class="av">Ш</span><span>Шынгыс<small>Wien · студент</small></span><span class="n"><svg class="ic"><use href="#i-star"/></svg> 3/3</span></div>
@@ -1045,9 +883,9 @@ section{padding-block:66px}
       <svg class="cl" viewBox="0 0 120 50"><use href="#cloudS"/></svg>
       <svg class="cl b" viewBox="0 0 120 50"><use href="#cloudS"/></svg>
       <div class="houses">
-        <div class="hs"><div class="th w1" aria-hidden="true"><svg viewBox="0 0 120 66"><path d="M0 60L20 16Q60 -8 100 16L120 60Q60 48 0 60Z" fill="#8C6CE0"/><path d="M8 54Q60 46 112 54" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M13 41Q60 33 107 41" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M18 28Q60 20 102 28" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M23 15Q60 7 97 15" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M0 60Q60 48 120 60V66Q60 54 0 66Z" fill="#6A47B0"/></svg><i></i><b>1</b></div><span class="rn">1</span><span class="lb" id="h1">Im März</span><span class="q">Wann? Wo?</span></div>
-        <div class="hs h2v"><div class="th w2" aria-hidden="true"><svg viewBox="0 0 120 66"><path d="M0 60L20 16Q60 -8 100 16L120 60Q60 48 0 60Z" fill="#7652BB"/><path d="M8 54Q60 46 112 54" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M13 41Q60 33 107 41" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M18 28Q60 20 102 28" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M23 15Q60 7 97 15" fill="none" stroke="#553A8E" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M0 60Q60 48 120 60V66Q60 54 0 66Z" fill="#553A8E"/></svg><i></i><b>2</b></div><span class="rn">2</span><span class="lb" id="h2">besuche</span><span class="q">Глагол</span></div>
-        <div class="hs"><div class="th w3" aria-hidden="true"><svg viewBox="0 0 120 66"><path d="M0 60L20 16Q60 -8 100 16L120 60Q60 48 0 60Z" fill="#8C6CE0"/><path d="M8 54Q60 46 112 54" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M13 41Q60 33 107 41" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M18 28Q60 20 102 28" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M23 15Q60 7 97 15" fill="none" stroke="#6A47B0" stroke-width="2.4" stroke-dasharray="9 4"/><path d="M0 60Q60 48 120 60V66Q60 54 0 66Z" fill="#6A47B0"/></svg><i></i><b>3</b></div><span class="rn">3</span><span class="lb" id="h3">ich</span><span class="q">Wer?</span></div>
+        <div class="hs"><svg class="hb" viewBox="0 0 120 130"><use href="#house"/></svg><span class="rn">1</span><span class="lb" id="h1">Im März</span><span class="q">Wann? Wo?</span></div>
+        <div class="hs h2v"><svg class="hb" viewBox="0 0 120 130"><use href="#house"/></svg><span class="rn">2</span><span class="lb" id="h2">besuche</span><span class="q">Глагол</span></div>
+        <div class="hs"><svg class="hb" viewBox="0 0 120 130"><use href="#house"/></svg><span class="rn">3</span><span class="lb" id="h3">ich</span><span class="q">Wer?</span></div>
       </div>
       <div class="ground">
         <svg class="gr" viewBox="0 0 400 120" preserveAspectRatio="none"><path d="M0 30 Q100 10 200 30 T400 24 V120 H0Z" fill="#6CCB6F"/><path d="M-10 78 Q120 40 260 70 T420 60" fill="none" stroke="#F2B064" stroke-width="30"/><path d="M-10 78 Q120 40 260 70 T420 60" fill="none" stroke="#F8D49C" stroke-width="21"/><path d="M0 104 Q90 90 180 112 L180 120 H0Z" fill="#4FB866"/></svg>
@@ -1273,7 +1111,7 @@ section{padding-block:66px}
     <g class="bob"><use href="#owl" x="120" y="66" width="56" height="66"/></g>
   </svg>
 </section>
-<footer>Stellas Deutsch · гайд по немецкой грамматике<span data-ru-only> · <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">@stellasdeutsch</a></span></footer>
+<footer>Stellas Deutsch · гайд по немецкой грамматике · <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">@stellasdeutsch</a></footer>
 </main>
 
 <script>
@@ -1623,7 +1461,7 @@ function invInit(){
       z.innerHTML = placed.map(function(ti,p){ return '<button type="button" class="tile' + (final ? ' ' + role(it, ti, p) : '') + '" data-p="'+p+'">' + disp(it, ti, p) + '</button>'; }).join('');
       if(!final) $$('.tile', z).forEach(function(b){ b.onclick = function(){ var p = +b.dataset.p, ti = placed[p]; placed.splice(p,1); $('#pool .tile[data-i="'+ti+'"]', box).classList.remove('gone'); zone(); }; });
       var last = z.lastElementChild; if(last && G && !reduce && !final) G.from(last, {y:30, scale:.7, duration:.4, ease:'back.out(2.6)'});
-      if($('#exCheck')) $('#exCheck').disabled = placed.length !== it.t.length;
+      $('#exCheck').disabled = placed.length !== it.t.length;
     }
     function check(){
       var it = EX[qi], ok = placed.every(function(ti,p){ return ti === it.a[p]; });
@@ -1698,92 +1536,5 @@ function invInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', invInit); else invInit();
 </script>
 
-<script data-polish>
-(function(){
-  var $ = function(s, r){ return (r || document).querySelector(s); };
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate || !window.MutationObserver) return;
-  var EASE = 'cubic-bezier(.22,1,.36,1)', IO = 'cubic-bezier(.55,0,.3,1)';
-
-  /* street: a guest takes house 1, the subject is thrown out of it and hops over the verb into house 3 */
-  var h1 = $('#h1'), h2 = $('#h2'), h3 = $('#h3'), street = $('#street'), run = [];
-  function move(){
-    run.forEach(function(a){ a.cancel(); }); run = [];
-    var a = h1.parentNode.getBoundingClientRect(), c = h3.parentNode.getBoundingClientRect(), dx = a.left + a.width/2 - c.left - c.width/2, up = -a.height*.62;
-    if(window.gsap){ [h1, h3].forEach(function(el){ gsap.killTweensOf(el); gsap.set(el, {scale:1, rotation:0}); }); }
-    h3.classList.add('away');
-    /* the guest arrives */
-    run.push(h1.animate([{translate:'-50% -190%', opacity:0}, {translate:'-50% -50%', opacity:1}], {duration:520, delay:620, easing:EASE, fill:'backwards'}));
-    /* the subject was there first */
-    var P = function(x, y){ return {translate:'calc(-50% + ' + x + 'px) calc(-50% + ' + y + 'px)'}; };
-    var kf = [
-      Object.assign(P(dx, 0), {offset:0}),
-      Object.assign(P(dx, 0), {offset:.4, easing:'ease-out'}),
-      Object.assign(P(dx*.5, up), {offset:.7, easing:'ease-in'}),
-      Object.assign(P(0, 0), {offset:1})
-    ];
-    var hop = h3.animate(kf, {duration:1700, delay:0, easing:'linear', fill:'backwards'});
-    hop.onfinish = function(){ h3.classList.remove('away'); h3.animate([{scale:'1.16 .84'}, {scale:'1'}], {duration:380, easing:EASE}); };
-    run.push(hop);
-    /* the verb does not leave: it only shakes its head */
-    run.push(h2.animate([{rotate:'0deg'}, {rotate:'-7deg'}, {rotate:'7deg'}, {rotate:'-4deg'}, {rotate:'0deg'}], {duration:620, delay:1000, easing:'ease-in-out'}));
-  }
-  if(h1 && h2 && h3 && street){
-    var seen = false;
-    new IntersectionObserver(function(es){ seen = es[0].isIntersecting; }, {threshold:.3}).observe(street);
-    new MutationObserver(function(){ if(seen) setTimeout(move, 0); }).observe(h1, {childList:true, characterData:true, subtree:true});
-  }
-
-  /* sentence grid: while the others trade places, the verb is pinned */
-  var grid = $('#sgrid'), verb = grid && $('.tk.v', grid), col = grid && $('.col.vb', grid);
-  if(verb && col) new MutationObserver(function(){
-    if(!verb.classList.contains('glow') || verb._g) return;
-    verb._g = true; setTimeout(function(){ verb._g = false; }, 600);
-    verb.animate([{scale:'1'}, {scale:'1.22'}, {scale:'1'}], {duration:520, delay:420, easing:IO});
-  }).observe(verb, {attributes:true, attributeFilter:['class']});
-})();
-/* == phone first == */
-(function(){
-  var d = document, $ = function(s){ return d.querySelector(s); };
-  function start(){
-    var G = window.gsap; if(!G || !window.ScrollTrigger) return;
-    G.registerPlugin(ScrollTrigger);
-    G.matchMedia().add('(prefers-reduced-motion: no-preference)', function(){
-      var town = $('.town'); 
-      if(town){
-        var a = $('.ts.a'), v = $('.ts.v'), s = $('.ts.s'), r = $('.ts.r'), nail = $('.nailx'), ow = $('.town .ow'), th = G.utils.toArray('.town .th');
-        /* the paper street is stood up house by house */
-        G.from(th, {scaleY:0, transformOrigin:'50% 100%', duration:.55, stagger:.11, ease:'back.out(1.7)', delay:.05});
-        G.from('.town .cl', {x:function(i){ return i ? 90 : -120; }, duration:1.2, ease:'power3.out'});
-        G.from([ow, r], {y:120, duration:.6, ease:'back.out(1.6)', stagger:.08, delay:.35});
-        /* Ich gehe morgen: the guest pushes into house 1, ich hops over the verb to house 3, the verb is nailed down */
-        var W = town.offsetWidth, D = W*.64, low = a.textContent.toLowerCase(), cap = a.textContent, big = s.textContent.charAt(0).toUpperCase() + s.textContent.slice(1), sm = s.textContent;
-        var say = function(e, t){ return function(){ e.textContent = t; }; };
-        var t = G.timeline({repeat:3, repeatDelay:2.6, delay:.55});
-        t.call(say(a, low)).call(say(s, big))
-         .fromTo(s, {x:-D, y:-60, autoAlpha:0}, {x:-D, y:0, autoAlpha:1, duration:.35, ease:'back.out(2)'}, 0)
-         .fromTo(v, {y:-60, autoAlpha:0}, {y:0, autoAlpha:1, duration:.35, ease:'back.out(2)'}, .1)
-         .fromTo(a, {x:D, y:-60, scale:1, rotation:0, autoAlpha:0}, {y:0, autoAlpha:1, duration:.35, ease:'back.out(2)'}, .2)
-         .fromTo(nail, {y:-70, autoAlpha:0}, {y:0, autoAlpha:1, duration:.22, ease:'power4.in'}, .72)
-         .fromTo(v, {scale:1}, {scale:.93, duration:.07, repeat:1, yoyo:true}, .94)
-         .to(a, {x:D*.86, y:58, rotation:6, duration:.28, ease:'power2.out'}, 1.4).to(a, {x:D*.3, y:62, rotation:-4, duration:.4, ease:'power1.in'}, 1.68).call(say(a, cap), null, 2.05)
-         .to(a, {x:0, y:0, rotation:0, duration:.42, ease:'power3.out'}, 2.05)
-         .to(s, {x:-D*.5, y:-104, rotation:-14, duration:.36, ease:'power2.out'}, 2.12).call(say(s, sm), null, 2.48)
-         .to(s, {x:0, y:0, rotation:0, duration:.36, ease:'power2.in'}, 2.48).fromTo(s, {scaleY:1}, {scaleY:.76, duration:.09, repeat:1, yoyo:true, transformOrigin:'50% 100%'}, 2.84)
-         .to(v, {rotation:-7, duration:.09, repeat:5, yoyo:true, ease:'sine.inOut'}, 2.2).to(v, {rotation:0, duration:.1}, 2.78)
-         .to(ow, {y:-16, duration:.17, repeat:3, yoyo:true, ease:'power2.out'}, 2.95);
-        town.addEventListener('click', function(){ t.restart(); });
-        ScrollTrigger.create({trigger:town, start:'top bottom', end:'bottom top', onToggle:function(q){ q.isActive ? t.resume() : t.pause(); }});
-        G.to('.town .cl', {y:26, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
-      }
-      /* number plates swing onto their screws */
-      G.utils.toArray('.stat .num').forEach(function(n, i){ G.from(n, {rotation:i % 2 ? 26 : -26, y:-30, transformOrigin:'8% 50%', duration:1.1, ease:'elastic.out(1,.45)', scrollTrigger:{trigger:n, start:'top 86%', once:true}}); });
-      G.from('#street .th', {scaleY:0, transformOrigin:'50% 100%', duration:.6, stagger:.12, ease:'back.out(1.6)', scrollTrigger:{trigger:'#street', start:'top 78%', once:true}});
-      G.from('.feat .o', {yPercent:70, duration:.7, stagger:.1, ease:'back.out(1.5)', scrollTrigger:{trigger:'.feats', start:'top 80%', once:true}});
-    });
-  }
-  d.readyState === 'loading' ? d.addEventListener('DOMContentLoaded', start) : start();
-})();
-/* == end phone first == */
-</script>
 </body>
 </html>
